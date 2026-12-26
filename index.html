@@ -1,23 +1,618 @@
+
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
-  </body>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
+<title>2027 커넥티드카 기아·현대 할인 및 전기차 자동차보험 기준</title>
+<meta name="description" content="2027년 적용 현대 블루링크·기아 커넥트 커넥티드카 할인 특약 요율과 중복 제한, 전기차 전용 특약, 자기부담금·할증기준 및 조건별 실전 시뮬레이션을 한눈에 정리했습니다.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2027 커넥티드카 기아·현대 할인 및 전기차 자동차보험 기준">
+<meta property="og:description" content="현대 블루링크·기아 커넥트 기반 커넥티드카 할인율과 중복 제한, 전기차 전용 특약, 실무 분쟁 기준 및 실전 시뮬레이션 요약.">
+<meta property="article:published_time" content="2026-12-26" data-auto-date="latest">
+<meta property="article:modified_time" content="2026-12-26" data-auto-date="latest">
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--line:#cbd5e1;--brand:#0f4c81;--soft:#eff6ff;--warn:#fefce8;--warn-line:#eab308}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.68;font-size:16px}
+.wrap{max-width:920px;margin:0 auto;padding:24px 16px 48px}
+header.doc-head{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:20px}
+.badge{display:inline-block;background:var(--soft);color:var(--brand);font-size:13px;font-weight:700;padding:4px 10px;border-radius:6px;margin-bottom:10px}
+h1{font-size:clamp(1.45rem,3vw,2rem);line-height:1.3;margin:0 0 12px;color:#0b1f3a}
+.meta-row{font-size:14px;color:var(--muted);margin-bottom:16px}
+.bluf{background:var(--soft);border-left:4px solid var(--brand);padding:14px 16px;border-radius:0 8px 8px 0;font-size:15.5px}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:24px}
+nav.toc strong{display:block;margin-bottom:8px;font-size:15px}
+nav.toc ol{margin:0;padding-left:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:6px 18px}
+nav.toc a{color:var(--brand);text-decoration:none;font-size:14.5px}
+nav.toc a:hover{text-decoration:underline}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:20px}
+h2{font-size:1.28rem;color:#0b1f3a;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:1.08rem;color:#1e293b;margin:20px 0 8px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:20px}
+li{margin-bottom:6px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0 18px;border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;min-width:600px;font-size:14.5px;background:#fff}
+caption{text-align:left;font-weight:700;padding:10px 12px;background:#f1f5f9;color:#0f172a;border-bottom:1px solid var(--line);font-size:14.5px}
+th,td{padding:10px 12px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+th{background:#f8fafc;font-weight:700;color:#1e293b;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+dl{margin:12px 0;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:12px 16px}
+dt{font-weight:700;color:var(--brand);margin-top:8px}
+dt:first-child{margin-top:0}
+dd{margin:4px 0 8px;color:var(--ink)}
+.note-box{background:var(--warn);border-left:4px solid var(--warn-line);padding:12px 15px;border-radius:0 8px 8px 0;font-size:14.5px;margin:14px 0}
+.sim-card{border:1px solid #cbd5e1;border-radius:10px;padding:16px;margin-top:16px;background:#fcfdff}
+.sim-card h3{margin-top:0;color:var(--brand)}
+.faq-item{border-top:1px solid #e2e8f0;padding-top:14px;margin-top:14px}
+.faq-item:first-of-type{border-top:none;padding-top:0;margin-top:0}
+footer.doc-foot{background:#f1f5f9;border:1px solid var(--line);border-radius:10px;padding:18px 20px;font-size:13.5px;color:var(--muted)}
+@media (max-width:640px){.wrap{padding:14px 10px 32px}section,header.doc-head{padding:16px}table{font-size:13.5px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "#webpage",
+      "name": "2027 커넥티드카 기아·현대 할인 및 전기차 자동차보험 기준",
+      "description": "2027년 적용 현대 블루링크·기아 커넥트 커넥티드카 할인 특약 요율과 중복 제한, 전기차 전용 특약, 자기부담금·할증기준 및 조건별 실전 시뮬레이션 가이드",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "mainEntity": { "@id": "#article" }
+    },
+    {
+      "@type": "Article",
+      "@id": "#article",
+      "headline": "2027 커넥티드카 기아·현대 할인 특약과 전기차 자동차보험 실무 기준",
+      "description": "현대자동차 블루링크, 기아 커넥트, 제네시스 커넥티드 서비스 기반 커넥티드카 할인 특약과 전기차 전용 보장·할증·실무 분쟁 기준 정리",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "keywords": ["커넥티드카 할인", "현대 블루링크 보험 할인", "기아 커넥트 보험 할인", "커넥티드카 안전운전 특약", "전기차 자동차보험", "전기차 화재안심보험", "가입경력 인정제도"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "현대 블루링크나 기아 커넥트 커넥티드카 할인과 안전운전(UBI) 할인은 중복 적용되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "출고 시 사고통보장치 장착 및 서비스 개통을 기준으로 적용하는 커넥티드카 기본 할인 특약(약 0.1~7.0% 범위)과 주행 데이터를 평가하는 커넥티드카 안전운전(UBI) 할인 특약(약 8.7~29.5% 범위)은 별개 특약이므로 대부분 손해보험사에서 중복 가입할 수 있습니다. 다만 커넥티드카 안전운전 특약과 티맵·네이버지도·카카오내비 등 내비게이션 앱 기반 안전운전 특약 간에는 중복 적용이 불가해 유리한 한 가지만 선택해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "차량 출고 후 커넥티드카 무료 제공 기간이 끝나면 보험 할인도 취소되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "신규 가입 또는 갱신 청약 시점에 제조사의 커넥티드카 서비스(현대 블루링크·기아 커넥트·제네시스 커넥티드)가 정상 가입·활성화되어 있어야 특약 요건을 충족합니다. 무상 이용 기간 만료 후 유료 전환을 하지 않아 서비스가 해지된 상태라면 다음 갱신 시 특약 적용 대상에서 제외될 수 있으므로, 청약 전 앱에서 서비스 활성 상태와 라이트·기본 요금제 유지 여부를 확인해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "가족 명의로 개통된 블루링크·기아 커넥트 점수로도 할인을 받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "커넥티드카 안전운전(UBI) 할인 특약은 원칙적으로 자동차보험 기명피보험자 본인 명의 계정과 최근 90일 이내 주행거리 1,000km 이상(보험사별 상이) 실적을 기준으로 전산 조회됩니다. 부부나 부모·자녀 명의로 커넥티드 서비스가 연결되어 있다면 전산 조회 단계에서 비대상으로 처리될 수 있어, 가입 전 기명피보험자 명의로 주계약자 또는 연동 계정을 정비해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "전기차 배터리 신품가액(신가보상) 특약을 꼭 넣어야 하는 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보통약관 자기차량손해는 고가 부품인 구동용 배터리를 새 부품으로 교환할 때 사용 연한에 따른 감가상각 금액을 공제하고 지급합니다. 배터리 신가보상 특약에 가입하면 파손으로 부득이하게 새 배터리로 교체할 때 감가상각을 공제하지 않고 보험가액 한도 내에서 신품가액 기준으로 보상받을 수 있어 차령이 경과한 전기차일수록 실질 체감 효용이 큽니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "물적사고 할증기준금액 200만원 이하로 보험 처리하면 다음 해 보험료가 전혀 오르지 않나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "그렇지 않습니다. 물적사고 할증기준금액 200만원 이하 사고는 우량할인·불량할증등급 평가에서 0.5점으로 산정되어 단일 사고만으로 즉시 등급 할증(1점 단위)이 되지 않을 수 있으나, 최근 3년간 사고 건수를 반영하는 사고건수별 특성요율과 무사고 할인 상실이 작동해 갱신 보험료가 인상될 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "전기차 화재안심보험에 자동 가입되어 있으면 개인 자동차보험 대물배상을 낮춰도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "대물배상 한도를 낮추는 것은 권장되지 않습니다. 2026년 7월 시행된 전기차 화재안심보험은 주차·충전 중 발생한 화재로 인한 제3자 대물 피해를 우선 보상하는 정책성 안전망이며, 주행 중 교통사고로 인한 고가 수입차 파손이나 다중 추돌 손해는 개인 자동차보험 대물배상 담보에서 처리되므로 대물 10억원 이상 설정을 유지하는 것이 안전합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "운전자 범위를 변경하거나 커넥티드카 특약을 중도에 추가하면 언제부터 효력이 발생하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "운전자 범위·연령한정 변경 및 일반 단기(임시)운전자확대특약은 원칙적으로 신청 당일 24시(익일 00시)부터 보장이 개시되므로 운전 당일 변경 시 보장 공백이 발생할 수 있습니다. 반면 커넥티드카 할인·안전운전 특약이나 마일리지 특약은 잔여 보험기간 90일(3개월) 이상 등 보험사 기준을 충족할 경우 중도 추가 가입 후 잔여 기간에 대해 일할 계산 환급이 가능합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="doc-head">
+  <span class="badge">2027년 적용 최신 기준 · 자동차보험·전기차 실무 가이드</span>
+  <h1>커넥티드카 기아·현대 할인 특약과 전기차 자동차보험 완벽 기준</h1>
+  <div class="meta-row">
+    최종 확인 기준일: <time datetime="2026-12-26" data-auto-date="latest">2026년 12월 26일</time> · 적용 대상: 2027년 갱신·신규 개인용·업무용 승용 계약
+  </div>
+  <div class="bluf">
+    <strong>핵심 요약:</strong> 현대자동차 블루링크(BlueLink)·기아 커넥트(Kia Connect)·제네시스 커넥티드 차량은 <strong>사고통보장치 기반 커넥티드카 기본 할인(약 0.1~7.0%)</strong>과 <strong>운행 데이터 기반 안전운전(UBI) 할인(약 8.7~29.5%)</strong>을 중복 적용할 수 있으며, 월별 안전운전 실적 추가 특약 및 커넥티드 마일리지까지 결합 시 체감 보험료 절감 폭이 가장 큽니다. 다만 내비게이션 앱(TMAP·네이버지도·카카오내비) 안전운전 특약과는 중복 가입이 불가하고, 기명피보험자 본인 명의 계정·최근 90일 주행거리 1,000km 이상 요건과 전기차 전용 특약(배터리 신가보상·화재안심보험·고출력 대차 기준)을 함께 점검해야 갱신 손실을 막을 수 있습니다.
+  </div>
+</header>
+
+<nav class="toc" aria-label="문서 목차">
+  <strong>문서 목차</strong>
+  <ol>
+    <li><a href="#sec-connected">1. 기아·현대 커넥티드카 할인 구조와 중복 제한</a></li>
+    <li><a href="#sec-rating">2. 연령·운전경력·할인할증등급 산정 원리</a></li>
+    <li><a href="#sec-ev-riders">3. 주요 특약 및 전기차 전용 특약 요율 범위</a></li>
+    <li><a href="#sec-disputes">4. 실무 분쟁·예외 기준 및 2027년 제도 근거</a></li>
+    <li><a href="#sec-sim">5. 조건 변경 전·후 실전 시뮬레이션 (3건)</a></li>
+    <li><a href="#sec-faq">6. 자주 묻는 질문 (FAQ)</a></li>
+  </ol>
+</nav>
+
+<main>
+<article>
+
+<section id="sec-connected">
+  <h2>1. 기아·현대 커넥티드카 할인 특약 구조와 중복 적용 기준</h2>
+  <p>현대자동차 블루링크(BlueLink), 기아 커넥트(Kia Connect), 제네시스 커넥티드 서비스(GCS) 이용 차량은 크게 '커넥티드카 기본 할인(사고통보장치 장착)'과 '커넥티드카 안전운전(UBI) 할인' 두 가지 특약을 동시에 활용할 수 있으며, 두 특약은 목적과 평가 대상이 달라 대부분 손해보험사에서 중복 가입이 허용됩니다.</p>
+  <p>실무에서 가장 빈번히 발생하는 누락 원인은 두 특약을 하나로 혼동하거나, 스마트폰 내비게이션 앱 할인과 동시에 선택하려다 전산 거절되는 사례입니다. 아래 표는 기아·현대 계열 커넥티드카 관련 특약의 작동 원리와 주요 손해보험사 공시 기준 할인율 범위를 구분한 기준입니다.</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption>표 1. 현대 블루링크·기아 커넥트 기반 커넥티드카 관련 할인 특약 구분 및 요율 범위 (2026년 공시·2027년 적용 참고 기준)</caption>
+      <thead>
+        <tr>
+          <th scope="col">특약 구분</th>
+          <th scope="col">평가 기준 및 가입 요건</th>
+          <th scope="col">통상 할인율 범위</th>
+          <th scope="col">중복 적용 및 주의사항</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>커넥티드카 할인 특약</strong><br>(사고통보장치 장착)</td>
+          <td>출고 시 통신 단말기(TCU) 장착 및 제조사 커넥티드 서비스(블루링크·기아 커넥트 등) 가입·활성화 상태</td>
+          <td><strong>약 0.1% ~ 7.0%</strong><br>(차령·손보사별 차등: 예) 신차~5년 3.5~5.5%대)</td>
+          <td>애프터마켓 사제 단말기·휴대폰 앱 불가. <strong>안전운전(UBI) 특약과 중복 가능</strong></td>
+        </tr>
+        <tr>
+          <td><strong>커넥티드카 안전운전(UBI)</strong></td>
+          <td>최근 90일 내 주행거리 1,000km 이상(보험사별 상이) 및 안전운전점수 기준(통상 70~81점 이상) 충족</td>
+          <td><strong>약 8.7% ~ 29.5%</strong><br>(점수 구간 및 기명피보험자 연령별 차등)</td>
+          <td>TMAP·네이버지도·카카오내비 UBI 특약과 <strong>중복 불가(택 1)</strong>. 기명피보험자 본인 계정 원칙</td>
+        </tr>
+        <tr>
+          <td><strong>월별 안전운전점수 추가 특약</strong><br>(일부 손보사 운영)</td>
+          <td>커넥티드카 UBI 가입자 중 직전 1년 또는 보험기간 내 월 안전운전점수 70점 이상 9회 이상 달성</td>
+          <td><strong>5.0% 추가 할인</strong><br>(선할인 또는 만기 후환급 선택)</td>
+          <td>기존 커넥티드카 기본 할인 및 커넥티드카 UBI와 결합 적용(선할인·후환급 중복 불가)</td>
+        </tr>
+        <tr>
+          <td><strong>커넥티드 방식 마일리지</strong></td>
+          <td>블루링크·기아 커넥트 차량 서버를 통해 누적 주행거리 자동 전송(사진 촬영 생략)</td>
+          <td><strong>약 2.2% ~ 47%대</strong><br>(사진전송 대비 약 0.7~1.2%p 우대 사례 존재)</td>
+          <td>연간 주행거리 초과 시 불이익(환수·할증) 없음. 승용차 5부제 특약과 동시 가입 제한</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note-box">
+    <strong>실무 체크포인트:</strong> 기아 커넥트·현대 블루링크 안전운전점수는 급가속·급감속·심야(22시~04시 등) 운행 빈도를 반영해 최근 90일 주행 데이터로 산출됩니다. 신차 출고 직후 주행거리가 1,000km 미만이라면 계약 시점에는 커넥티드카 기본 할인과 마일리지만 우선 적용하고, 출고 후 90일 내 1,000km를 달성한 뒤(잔여 보험기간 90일 이상 조건 충족 시) 고객센터나 다이렉트 앱에서 커넥티드카 UBI 특약을 중도 추가해 잔여기간 일할 환급을 받는 전략이 유리합니다.
+  </div>
+</section>
+
+<section id="sec-rating">
+  <h2>2. 연령·운전경력·무사고 등급에 따른 보험료 산정 구조</h2>
+  <p>개인용 자동차보험 기본보험료는 기명피보험자의 연령한정·운전자범위 조건, 최초 가입 후 누적된 가입경력요율(최대 3년 차등), 그리고 사고 이력을 반영하는 29단계 우량할인·불량할증등급(1Z~29P)의 세 가지 축이 곱해져 산출됩니다.</p>
+  <p>특히 2026년 11월 금융감독원이 개편한 청년층 가입 안내 기준에 따라, 부모 명의 보험에 단순 운전자 범위(가족한정)로만 포함된 것이 아니라 <strong>가입경력인정자(종피보험자)</strong>로 등록되어 있어야만 본인 명의 첫차 가입 시 경력과 무사고 이력을 동시에 인정받을 수 있습니다.</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption>표 2. 자동차보험 기본 요율 결정 3대 축과 할인·할증 등급(1Z~29P) 작동 원리</caption>
+      <thead>
+        <tr>
+          <th scope="col">산정 요소</th>
+          <th scope="col">세부 구분 및 적용 범위</th>
+          <th scope="col">할인·할증 반영 원리</th>
+          <th scope="col">실무 확인 기준</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>우량할인·불량할증등급</strong></td>
+          <td>1Z ~ 29P 총 29등급 체계<br>(최초 가입 기본 <strong>11Z</strong> 부여)</td>
+          <td>무사고 1년마다 1등급 상승(할인). 사고 시 사고점수 1점당 1등급 하락(할증), 1등급 악화 시 통상 약 7% 내외 인상 요인</td>
+          <td>18년 이상 무사고 시 보호등급(P) 부여(1점 이하 사고 시 등급 할증 유예, 단 사고건수요율 별도)</td>
+        </tr>
+        <tr>
+          <td><strong>사고점수 및 특성요율</strong></td>
+          <td>우량·불량 등급(점수) +<br>사고건수별 특성요율(직전 3년 건수)</td>
+          <td>물적사고 할증기준(50·100·150·200만원) 이하 0.5점, 초과 1점(자차 1억 초과 시 +1점). 0.5점 2건 합산 시 1점 할증</td>
+          <td>0.5점 단일 사고도 무사고 할인 상실 및 사고건수 요율로 갱신료 상승 가능</td>
+        </tr>
+        <tr>
+          <td><strong>가입경력요율 및<br>경력인정제도</strong></td>
+          <td>0년(초가입) ~ 3년 이상<br>(종피보험자·군 운전병·장기렌트 등)</td>
+          <td>경력 미인정 대비 최대 3년 경력 및 부모 보험 무사고 경력 인정 시 첫차 보험료 대폭 경감(금감원 사례 기준 46.1% 절감)</td>
+          <td>동일 기간 중복 경력 합산 불가. 가입 후 사후 등록·차액 환급 신청 가능</td>
+        </tr>
+        <tr>
+          <td><strong>차량모델등급</strong></td>
+          <td>보험개발원 <strong>1등급 ~ 26등급</strong><br>(기준 16등급 = 참조요율 100%)</td>
+          <td>손상성·수리성·부품가액 반영, 26등급 방향이 자차 요율 저렴(참조요율 기준 1등급 200% ~ 26등급 50%)</td>
+          <td>매년 1월 등급 조정 반영. 세부 모델 등급은 <span data-check="external">[직접 확인 필요: 보험개발원 차량모델등급 조회]</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <dl>
+    <dt>가입경력 인정 가능 6대 공식 경력 유형</dt>
+    <dd>① 가족(배우자·부모·자녀 등) 자동차보험의 가입경력인정자 등록 기간(계약당 최대 2명, 2016년 10월 이후 계약 기준) ② 군 운전병 복무 기간(교육기간 제외 실제 운전 기간, 건설기계 제외) ③ 관공서·법인체 순수 운전직 근무 기간 ④ 택시·버스·화물 공제조합 가입 기간 ⑤ 해외 자동차보험 피보험자(Insured) 가입 기간 ⑥ 개인 명의 장기렌터카 임차인 본인 운전 기간(최대 합산 3년 인정).</dd>
+    <dt>경력단절 후 재가입자 등급 적용 기준</dt>
+    <dd>본인 명의 계약 종료 후 3년을 초과해 재가입하더라도 일률적으로 11등급을 부여하지 않고, 과거 장기 무사고 경력 또는 다사고 위험도를 합리적으로 반영하는 개선 기준(금융위원회·금융감독원 2024년 발표 및 순차 시행 기준)이 적용됩니다.</dd>
+  </dl>
+</section>
+
+<section id="sec-ev-riders">
+  <h2>3. 주요 할인 특약 및 전기차 전용 특약 적용 요건·할인율 범위</h2>
+  <p>커넥티드카 특약 외에도 전기차 및 최신 현대·기아 차량 소유자는 마일리지·첨단안전장치·자녀할인을 통해 보험료를 절감하는 동시에, 고가의 구동용 배터리와 충전 중 감전·화재 리스크를 막는 전용 보장 특약을 별도로 점검해야 합니다.</p>
+  <p>특히 전기차는 차량기준가액이 동급 내연기관 대비 높아 자기차량손해 담보 비중이 크므로, 할인 특약(요율 인하)과 보장 특약(배터리 신가보상·견인거리 확대)의 균형을 맞추는 설계가 필수입니다.</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption>표 3. 주요 할인 특약 및 전기차 전용 보장 특약 요건·적용 범위 비교</caption>
+      <thead>
+        <tr>
+          <th scope="col">구분</th>
+          <th scope="col">특약명</th>
+          <th scope="col">가입 및 적용 요건</th>
+          <th scope="col">할인율 범위 또는 보장 한도</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>할인</td>
+          <td><strong>마일리지(주행거리) 특약</strong></td>
+          <td>연간 환산 주행거리 1,000~18,000km 이하(사진전송 또는 커넥티드 자동 전송, 잔여 90일 이상 중도 가입 가능)</td>
+          <td><strong>약 2.2% ~ 47%대</strong><br>(전기차·초단거리 구간 확대 적용 추세)</td>
+        </tr>
+        <tr>
+          <td>할인</td>
+          <td><strong>첨단안전장치 할인</strong></td>
+          <td>출고 장착된 전방충돌방지(FCWS/AEBS)·차선이탈방지(LDWS/LKAS)·HUD·어라운드뷰(AVM)·스마트크루즈(SCC)</td>
+          <td><strong>약 0.1% ~ 24.1%</strong><br>(장치 조합 개수·연식·담보별 상이)</td>
+        </tr>
+        <tr>
+          <td>할인</td>
+          <td><strong>자녀(태아) 할인</strong></td>
+          <td>기명피보험자 또는 배우자 명의 태아 및 만 1~12세 이하 자녀(보험사별 연령·다자녀·1인/부부한정 조건 상이)</td>
+          <td><strong>약 0.3% ~ 32.3%</strong><br>(태아·영아·다자녀일수록 할인 폭 확대)</td>
+        </tr>
+        <tr>
+          <td>할인</td>
+          <td><strong>대중교통·걸음수·블랙박스</strong></td>
+          <td>직전 2~3개월 K-패스 등 대중교통 이용실적, 하루 5천보 이상 걸음수, 내장형 빌트인캠·블랙박스 장착</td>
+          <td>대중교통 4~10%, 걸음수 5~7%대, 블랙박스·빌트인캠 1.4~6.7%</td>
+        </tr>
+        <tr>
+          <td>전기차 보장</td>
+          <td><strong>배터리 신품가액(신가) 보상</strong></td>
+          <td>자차(또는 차량단독) 담보 가입한 연식 10년 이하 등 요건 충족 전기차의 구동배터리 파손 교체 시</td>
+          <td><strong>감가상각 미공제</strong><br>(보험가액 한도 내 새 배터리 가액 기준 보상, 노후 성능저하 제외)</td>
+        </tr>
+        <tr>
+          <td>전기차 보장</td>
+          <td><strong>충전 중 위험 보장</strong></td>
+          <td>충전 커넥터 체결·충전 중 감전, 화재, 폭발 등으로 인한 피보험자 신체 손해 발생 시</td>
+          <td>자기신체사고 또는 자동차상해 가입 한도 내 치료비·손해 보상</td>
+        </tr>
+        <tr>
+          <td>전기차 보장</td>
+          <td><strong>긴급출동 견인거리 확대</strong></td>
+          <td>배터리 방전·사고·고장으로 충전소 또는 정비공장 이동이 필요한 경우(일반 10km 한계 보완)</td>
+          <td><strong>무상 견인 최대 100km ~ 150km</strong><br>(일부 특약 현장 비상충전 지원)</td>
+        </tr>
+        <tr>
+          <td>정책 보장</td>
+          <td><strong>전기자동차 화재안심보험</strong><br>(2026.7.1. 시행)</td>
+          <td>보조금 참여 제작·수입사(현대·기아·제네시스 등) 출고 후 10년 이내 전기차(차주 추가 보험료 0원, 자동 적용)</td>
+          <td>주차·충전 중 화재로 인한 제3자 대물 피해 원인 규명 전 <strong>사고당 최대 150억원</strong>(연간 450억원) 우선 보상</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="sec-disputes">
+  <h2>4. 실무 분쟁·예외 기준 및 2027년 적용 최신 제도 근거</h2>
+  <p>자동차보험 가입과 보상 실무에서는 세부 트림별 차량가액 평가, 공동명의 차량의 명의자·경력 귀속, 자차 자기부담금 20%의 최소·최대 한도, 고출력 전기차 수리 중 대차 기준, 중도 계약 변경의 책임개시 시각에서 분쟁이 집중적으로 발생합니다.</p>
+  <p>특히 2026년 9월 10일 시행된「자동차손해배상 보장법 시행령」개정안과 2026년 7월 도입된「전기자동차 화재안심보험」이 2027년 계약에도 그대로 적용되므로, 약관상 예외 기준을 사전에 정확히 숙지해야 합니다.</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption>표 4. 전기차·커넥티드카 자동차보험 실무 분쟁 5대 핵심 기준</caption>
+      <thead>
+        <tr>
+          <th scope="col">분쟁·예외 항목</th>
+          <th scope="col">실무 판단 기준 및 약관 규정</th>
+          <th scope="col">소비자 유의사항</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>세부 트림·차량기준가액 차이</strong></td>
+          <td>실제 구입가나 보조금 차감액이 아니라 보험개발원이 분기마다 산정하는「차량기준가액표」의 차명·연식·트림별 금액이 자차 보험가입금액의 기준이 됨</td>
+          <td>스탠다드/롱레인지, 2WD/AWD 및 기본옵션 누락 시 전손·도난 보상 한도가 낮아질 수 있어 증권상 부속품·트림 가액 확인 필요</td>
+        </tr>
+        <tr>
+          <td><strong>단독 vs 공동명의 경력·할인</strong></td>
+          <td>자동차등록원부 지분율(예: 99:1)과 무관하게 보험계약은 공동명의자 중 1인(기명피보험자) 명의로 체결하며, 등급·경력은 기명피보험자만 적용</td>
+          <td>실제 운전자를 기명피보험자로 두지 않으면 경력이 쌓이지 않으므로, 공동명의 시 가입경력인정자 등록 및 커넥티드 계정 명의 일치 확인 필수</td>
+        </tr>
+        <tr>
+          <td><strong>자차 자기부담금 20% 한도</strong></td>
+          <td>물적사고 할증기준금액(통상 200만원) 선택 시 자기차량손해 수리비의 <strong>20%</strong>를 본인이 부담하되, <strong>최저 20만원 ~ 최고 50만원</strong> 구간으로 상·하한 적용</td>
+          <td>수리비 80만원 시 20%(16만원)가 아닌 최저 20만원을 부담하고, 수리비 400만원 시 20%(80만원)가 아닌 최고 50만원만 부담함</td>
+        </tr>
+        <tr>
+          <td><strong>수입·고출력 전기차 대차료</strong></td>
+          <td>자동차보험 표준약관상 동급(배기량·연식 유사) 최저요금 대여차가 기준이나, 금융감독원 개선 기준에 따라 <strong>출력 390kW 이상 고출력 전기차는 초대형(3,500cc 수준)</strong> 기준 산정(미대차 시 통상요금 35% 교통비)</td>
+          <td>고출력·수입 전기차는 일반 세단 기준이 아닌 출력·차종 기준 적용 여부 확인 필요(단, 민사소송 시 대법원 판례상 약관 기준이 법원을 절대 구속하지 않음)</td>
+        </tr>
+        <tr>
+          <td><strong>중도 변경(배서) 효력 시점</strong></td>
+          <td>운전자 범위·연령한정 변경 및 단기운전자확대특약은 원칙적으로 <strong>변경일 익일 00시(당일 24시)</strong>부터 효력 개시(일부 실시간 특약 제외). 할인 특약 중도 추가는 잔여 90일 이상 시 일할 환급</td>
+          <td>가족·지인에게 당일 차를 맡기면서 일반 단기특약을 가입하면 당일 사고는 무면책 처리될 수 있으므로 최소 전일 결제 또는 실시간 특약·원데이보험 활용</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>2027년 적용 주요 법령·공적 제도 근거</h3>
+  <ul>
+    <li><strong>국토교통부「자동차손해배상 보장법」및 동법 시행령(2026년 9월 10일 시행 개정령):</strong> 대인배상Ⅰ 의무가입 근거 및 상해등급 12~14급 경상환자가 사고일로부터 8주를 초과해 치료할 경우 자동차손해배상진흥원(자배원)의 치료 필요성·기간 검토(이의 시 공제분쟁조정분과위원회 심의) 절차를 적용해 불필요한 보험금 누수 방지.</li>
+    <li><strong>금융위원회·금융감독원「자동차보험 표준약관」및 가입절차 개편(2026년 11월 시행):</strong> 만 19~34세 청년층 가입 시 경력인정제도 및 할인특약 안내 팝업·설명을 의무화하고, 자기차량손해·대물배상 대차료 및 경력단절 재가입자 등급 승계 기준 규율.</li>
+    <li><strong>기후에너지환경부「전기자동차 화재안심보험」(2026년 7월 1일 시행):</strong> 보조금 참여 제작·수입사가 보험료를 분담해 최초 등록 후 10년 이내 전기차의 주차·충전 중 화재로 인한 제3자 대물 피해를 원인 규명 전 사고당 최대 150억원까지 우선 보상(등록 1년 이내 차량 무과실 책임 원칙 적용).</li>
+    <li><strong>보험개발원「차량모델등급」및「차량기준가액표」:</strong> 매년 1월 차량 손상성·수리성 실적에 따른 1~26등급 조정 및 분기별 차량기준가액 공시를 통해 자차 요율 및 보상 가액 산정.</li>
+  </ul>
+</section>
+
+<section id="sec-sim">
+  <h2>5. 조건 변경 전·후 실전 시뮬레이션 (기준 지수 100.0 비교 모델)</h2>
+  <p>개별 차량의 세부 모델등급과 보험사별 손해율에 따라 실제 원 단위 산출 보험료는 달라지므로, 아래 3건의 실전 시뮬레이션은 확인된 공식 요율 구조와 제도 수치를 기반으로 <strong>기준 조건(지수 100.0) 대비 상대 증감 및 한도·자기부담금 분기점</strong>을 정밀 비교한 모델입니다.</p>
+
+  <div class="sim-card">
+    <h3>시뮬레이션 1. 첫차 기준: 부모 차량 종피보험자 경력 인정 + 기아·현대 커넥티드카 결합</h3>
+    <p><strong>전제 조건:</strong> 만 28세 운전자가 현대·기아 신차 전기차(차량기준가액 4,500만원대 가정, 기명1인 한정·만 26세 이상)를 본인 명의 첫차로 가입하는 경우. 변경 전은 운전경력 미등록(경력 0년·11Z등급·특약 미적용) 상태(지수 100.0)이며, 변경 후는 부모님 차량에서 3년간 종피보험자 무사고 경력 인정 등록 후 커넥티드카 기본 할인(4.0% 가정) + 커넥티드카 UBI(20.0% 가정)를 결합한 경우입니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>시뮬레이션 1 비교표. 첫차 가입경력 인정제도 및 커넥티드카 특약 적용 전·후 변화</caption>
+        <thead>
+          <tr>
+            <th scope="col">비교 항목</th>
+            <th scope="col">변경 전 (경력 미등록·특약 미적용)</th>
+            <th scope="col">변경 후 (3년 무사고 인정 + 커넥티드카 결합)</th>
+            <th scope="col">변화 결과 및 실무 핵심</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>가입경력요율</strong></td>
+            <td>0년(초가입 할증 구간 적용)</td>
+            <td>3년 이상 경력 인정(할증 구간 해소)</td>
+            <td>첫차 할증 부담 대폭 제거</td>
+          </tr>
+          <tr>
+            <td><strong>무사고·등급</strong></td>
+            <td>11Z 기본 등급(무사고 경력 미인정)</td>
+            <td>부모 보험 3년 무사고 경력 반영(등급 개선)</td>
+            <td>금감원 공개 사례 기준 경력+무사고 3년 인정 시 약 46.1% 절감 효과</td>
+          </tr>
+          <tr>
+            <td><strong>커넥티드카 할인</strong></td>
+            <td>0% (미적용)</td>
+            <td>사고통보(약 3.5~5.5%) + UBI(약 13~26%)</td>
+            <td>복리·합산 적용 시 추가 약 20~30% 내외 절감 구간 진입</td>
+          </tr>
+          <tr>
+            <td><strong>상대 보험료 지수</strong></td>
+            <td><strong>100.0</strong> (기준)</td>
+            <td><strong>약 41.0 ~ 46.0 수준</strong> (복합 인하 모델)</td>
+            <td>실제 금액은 <span data-check="external">[직접 확인 필요: 가입 예정 손보사 다이렉트 계산 및 보험개발원 차량모델등급 조회]</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="sim-card">
+    <h3>시뮬레이션 2. 대물배상 2억원 vs 10억원 한도 및 고가 수입차·화재 사고 배상 비교</h3>
+    <p><strong>전제 조건:</strong> 기아·현대 전기차를 주행 및 아파트 지하주차장 충전 환경에서 운용하는 기명피보험자(30대, 무사고 14Z등급 가정). 주행 중 고가 수입차 추돌(손해액 3.5억원 가정) 및 지하주차장 충전 중 화재(제3자 피해 12억원 가정) 시 대물배상 2억원 vs 10억원 설정 차이를 비교합니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>시뮬레이션 2 비교표. 대물배상 2억원 vs 10억원 설정에 따른 비용 및 배상 한도 차이</caption>
+        <thead>
+          <tr>
+            <th scope="col">비교 항목</th>
+            <th scope="col">대물배상 2억원 설정</th>
+            <th scope="col">대물배상 10억원 설정</th>
+            <th scope="col">보상·비용 차이 결과</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>전체 보험료 지수</strong></td>
+            <td><strong>100.0</strong> (기준)</td>
+            <td><strong>약 100.5 ~ 102.0 수준</strong> (소폭 차등)</td>
+            <td>연간 추가 부담은 통상 수천원~1만원대 내외 소액 차등 <span data-check="external">[직접 확인 필요: 보험사별 담보 산출액]</span></td>
+          </tr>
+          <tr>
+            <td><strong>주행 중 고가 수입차·다중추돌 (3.5억원 손해)</strong></td>
+            <td>보험사 최대 2억원 지급 → <strong>차주 자부담 1.5억원 발생</strong></td>
+            <td>보험사 3.5억원 전액 지급 → <strong>차주 자부담 0원</strong></td>
+            <td>대물 10억원 설정으로 1.5억원 개인 배상 리스크 차단</td>
+          </tr>
+          <tr>
+            <td><strong>주차·충전 중 화재 (12억원 제3자 대물 피해)</strong></td>
+            <td>대물 2억원 초과분 → 참여 제조사 차량은 <strong>화재안심보험(최대 150억원)</strong> 우선 보상 검토</td>
+            <td>대물 10억원 초과 2억원 → 참여 제조사 차량은 <strong>화재안심보험</strong> 연계 보상</td>
+            <td>미참여 브랜드·10년 초과 차량·과실 분쟁 대비를 위해 개인 대물 10억 유지 필수</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="sim-card">
+    <h3>시뮬레이션 3. 특약 4종 결합 할인 및 자차 자기부담금·할증기준금액(200만원) 분기점</h3>
+    <p><strong>전제 조건:</strong> 만 35세 현대 블루링크·기아 커넥트 장착 전기차 소유자(연간 7,500km 주행, 안전운전점수 91점, 전방충돌·차선이탈·HUD 장착, 물적사고 할증기준금액 200만원, 자차 자기부담금 20%(최저 20만~최고 50만원) 가입). 특약 적용 전·후 보험료 변화와 수리비 80만원·200만원·300만원 발생 시 자기부담금·사고점수 분기점을 비교합니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>시뮬레이션 3-A 비교표. 커넥티드카·UBI·마일리지·첨단안전장치 결합 전·후 체감 할인 비교</caption>
+        <thead>
+          <tr>
+            <th scope="col">적용 특약 단계</th>
+            <th scope="col">반영 할인율 범위 (공시 기준 참고)</th>
+            <th scope="col">상대 보험료 지수</th>
+            <th scope="col">적용 방식 및 유의점</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>특약 미적용 기본 계약</strong></td>
+            <td>0%</td>
+            <td><strong>100.0</strong></td>
+            <td>기본 담보(대인·대물·자손/자상·자차) 산출 기준</td>
+          </tr>
+          <tr>
+            <td><strong>+ 커넥티드카 기본 &amp; 첨단장치</strong></td>
+            <td>커넥티드(3.5~5.5%) + 첨단장치(5~15%대)</td>
+            <td><strong>약 81.0 ~ 91.5</strong></td>
+            <td>가입 즉시 선할인 적용(전산 조회 또는 옵션 확인)</td>
+          </tr>
+          <tr>
+            <td><strong>+ 커넥티드카 UBI(91점) 결합</strong></td>
+            <td>UBI 약 18~26% 추가 적용</td>
+            <td><strong>약 60.0 ~ 75.0</strong></td>
+            <td>기명피보험자 명의·90일 1,000km 조건 충족 시 선할인(내비 UBI와 택 1)</td>
+          </tr>
+          <tr>
+            <td><strong>+ 커넥티드 마일리지(7,500km)</strong></td>
+            <td>구간별 약 20~26% 수준 추가 환급</td>
+            <td><strong>약 45.0 ~ 58.0</strong> (최종 체감)</td>
+            <td>만기 시 정산 환급(출동서비스 등 일부 특약 보험료는 할인 모수 제외)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption>시뮬레이션 3-B 비교표. 동일 조건 자차 수리비 구간별 자기부담금 및 할증기준(200만원) 분기점</caption>
+        <thead>
+          <tr>
+            <th scope="col">사고 수리비 (보험사 지급 기준)</th>
+            <th scope="col">자기부담금 20% 계산</th>
+            <th scope="col">실제 차주 부담금 (20만~50만)</th>
+            <th scope="col">보험사 지급액</th>
+            <th scope="col">사고점수 및 할증 분기점 (기준 200만원)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>수리비 80만원</strong></td>
+            <td>80만 × 20% = 16만원</td>
+            <td><strong>20만원</strong> (최저한도 적용)</td>
+            <td>60만원</td>
+            <td><strong>0.5점</strong> (단일 건 등급 유지, 단 3년 무사고 할인 소멸·건수요율 주의)</td>
+          </tr>
+          <tr>
+            <td><strong>수리비 200만원</strong></td>
+            <td>200만 × 20% = 40만원</td>
+            <td><strong>40만원</strong> (20% 정률 적용)</td>
+            <td>160만원</td>
+            <td><strong>0.5점</strong> (실지급액 160만원 ≤ 기준 200만원)</td>
+          </tr>
+          <tr>
+            <td><strong>수리비 300만원</strong></td>
+            <td>300만 × 20% = 60만원</td>
+            <td><strong>50만원</strong> (최고한도 적용)</td>
+            <td>250만원</td>
+            <td><strong>1.0점</strong> (실지급액 250만원 &gt; 기준 200만원 → <strong>1등급 할증</strong>)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="sec-faq">
+  <h2>6. 자주 묻는 질문 (FAQ)</h2>
+
+  <div class="faq-item">
+    <h3>현대 블루링크나 기아 커넥트 커넥티드카 할인과 안전운전(UBI) 할인은 중복 적용되나요?</h3>
+    <p>출고 시 사고통보장치 장착 및 서비스 개통을 기준으로 적용하는 <strong>커넥티드카 기본 할인 특약(약 0.1~7.0% 범위)</strong>과 주행 데이터를 평가하는 <strong>커넥티드카 안전운전(UBI) 할인 특약(약 8.7~29.5% 범위)</strong>은 별개 특약이므로 대부분 손해보험사에서 중복 가입할 수 있습니다. 다만 커넥티드카 안전운전 특약과 티맵·네이버지도·카카오내비 등 내비게이션 앱 기반 안전운전 특약 간에는 중복 적용이 불가해 유리한 한 가지만 선택해야 합니다.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>차량 출고 후 커넥티드카 무료 제공 기간이 끝나면 보험 할인도 취소되나요?</h3>
+    <p>신규 가입 또는 갱신 청약 시점에 제조사의 커넥티드카 서비스(현대 블루링크·기아 커넥트·제네시스 커넥티드)가 정상 가입·활성화되어 있어야 특약 요건을 충족합니다. 무상 이용 기간 만료 후 유료 전환을 하지 않아 서비스가 해지된 상태라면 다음 갱신 시 특약 적용 대상에서 제외될 수 있으므로, 청약 전 앱에서 서비스 활성 상태와 라이트·기본 요금제 유지 여부를 확인해야 합니다.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>가족 명의로 개통된 블루링크·기아 커넥트 점수로도 할인을 받을 수 있나요?</h3>
+    <p>커넥티드카 안전운전(UBI) 할인 특약은 원칙적으로 <strong>자동차보험 기명피보험자 본인 명의 계정</strong>과 최근 90일 이내 주행거리 1,000km 이상(보험사별 상이) 실적을 기준으로 전산 조회됩니다. 부부나 부모·자녀 명의로 커넥티드 서비스가 연결되어 있다면 전산 조회 단계에서 비대상으로 처리될 수 있어, 가입 전 기명피보험자 명의로 주계약자 또는 연동 계정을 정비해야 합니다.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>전기차 배터리 신품가액(신가보상) 특약을 꼭 넣어야 하는 이유는 무엇인가요?</h3>
+    <p>보통약관 자기차량손해는 고가 부품인 구동용 배터리를 새 부품으로 교환할 때 사용 연한에 따른 감가상각 금액을 공제하고 지급합니다. 배터리 신가보상 특약에 가입하면 파손으로 부득이하게 새 배터리로 교체할 때 감가상각을 공제하지 않고 보험가액 한도 내에서 신품가액 기준으로 보상받을 수 있어 차령이 경과한 전기차일수록 실질 체감 효용이 큽니다.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>물적사고 할증기준금액 200만원 이하로 보험 처리하면 다음 해 보험료가 전혀 오르지 않나요?</h3>
+    <p>그렇지 않습니다. 물적사고 할증기준금액 200만원 이하 사고는 우량할인·불량할증등급 평가에서 0.5점으로 산정되어 단일 사고만으로 즉시 등급 할증(1점 단위)이 되지 않을 수 있으나, 최근 3년간 사고 건수를 반영하는 <strong>사고건수별 특성요율</strong>과 <strong>무사고 할인 상실</strong>이 작동해 갱신 보험료가 인상될 수 있습니다.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>전기차 화재안심보험에 자동 가입되어 있으면 개인 자동차보험 대물배상을 낮춰도 되나요?</h3>
+    <p>대물배상 한도를 낮추는 것은 권장되지 않습니다. 2026년 7월 시행된 전기차 화재안심보험은 주차·충전 중 발생한 화재로 인한 제3자 대물 피해를 우선 보상하는 정책성 안전망이며, 주행 중 교통사고로 인한 고가 수입차 파손이나 다중 추돌 손해는 개인 자동차보험 대물배상 담보에서 처리되므로 대물 10억원 이상 설정을 유지하는 것이 안전합니다.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>운전자 범위를 변경하거나 커넥티드카 특약을 중도에 추가하면 언제부터 효력이 발생하나요?</h3>
+    <p>운전자 범위·연령한정 변경 및 일반 단기(임시)운전자확대특약은 원칙적으로 <strong>신청 당일 24시(익일 00시)</strong>부터 보장이 개시되므로 운전 당일 변경 시 보장 공백이 발생할 수 있습니다. 반면 커넥티드카 할인·안전운전 특약이나 마일리지 특약은 잔여 보험기간 90일(3개월) 이상 등 보험사 기준을 충족할 경우 중도 추가 가입 후 잔여 기간에 대해 일할 계산 환급이 가능합니다.</p>
+  </div>
+</section>
+
+</article>
+</main>
+
+<footer class="doc-foot">
+  <p><strong>참고 및 공식 출처 안내:</strong> 본 문서는 국토교통부「자동차손해배상 보장법」및 동법 시행령, 금융위원회·금융감독원「자동차보험 표준약관」및 소비자보호 제도 개선 자료, 보험개발원 차량모델등급·차량기준가액 제도, 기후에너지환경부「전기자동차 화재안심보험」안내, 국내 주요 손해보험사(삼성화재·현대해상·DB손해보험·KB손해보험 등) 다이렉트 자동차보험 특약 공시 내용을 바탕으로 작성된 일반 정보 안내 문서입니다.</p>
+  <p><strong>면책 고지:</strong> 특약별 정확한 할인율, 안전운전점수 구간, 마일리지 주행거리 구간 및 가입 가능 차령 기준은 보험사의 상품 개정(책임개시일 기준)과 기명피보험자 개인 조건에 따라 상이합니다. 실제 계약 체결 또는 변경 전 반드시 가입 예정 보험사의 공식 약관 및 상품설명서를 직접 확인하시기 바랍니다.</p>
+</footer>
+</div>
+</body>
 </html>
